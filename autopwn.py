@@ -6,8 +6,8 @@ import re
 import urllib.parse
 
 # ============================================
-#   JOY'S AUTOPWN FRAMEWORK v6.0
-#   Author: Joy Mahuvagara
+#   AUTOPWN FRAMEWORK v6.0
+#   Author: Security Researcher
 #   FULL VERSION — All Attack Modules
 #   New: Phase 0 — Deep Recon + Parameter
 #        Discovery + Attack Suggestion Engine
@@ -51,9 +51,9 @@ def banner():
     os.system("cls" if os.name == "nt" else "clear")
     print(f"""{RED}{BOLD}
     +----------------------------------------------+
-    |       JOY AUTOPWN FRAMEWORK v6.0             |
+    |       AUTOPWN FRAMEWORK v6.0                 |
     |       Full Automated Web Pentest Tool        |
-    |       Author: Joy Mahuvagara                 |
+    |       Author: Security Researcher            |
     |       For Educational / Lab Use Only         |
     +----------------------------------------------+
 {RESET}""")
@@ -69,11 +69,11 @@ def setup_report():
     report = f"pentest_report_{ts}.txt"
     with open(report, "w", encoding="utf-8") as f:
         f.write("=======================================================\n")
-        f.write("     JOY AUTOPWN FRAMEWORK v6.0 - PENTEST REPORT\n")
+        f.write("     AUTOPWN FRAMEWORK v6.0 - PENTEST REPORT\n")
         f.write("=======================================================\n")
         f.write(f"Target  : {base_url}\n")
         f.write(f"Date    : {datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')}\n")
-        f.write(f"Tester  : Joy Mahuvagara\n")
+        f.write(f"Tester  : Security Researcher\n")
         f.write("=" * 55 + "\n\n")
     print(f"{GREEN}[+] Report created: {report}{RESET}")
 
@@ -1389,7 +1389,7 @@ def main():
         elif choice == "10": run_crack()
         elif choice == "11": view_summary()
         elif choice == "12":
-            print(f"\n{GREEN}  Goodbye Joy! Keep hacking legally! 🔥{RESET}\n")
+            print(f"\n{GREEN}  Goodbye! Keep hacking legally! 🔥{RESET}\n")
             break
         else:
             print(f"{RED}  Invalid! Choose 1-12{RESET}")

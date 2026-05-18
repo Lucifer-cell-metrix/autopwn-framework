@@ -1,4 +1,4 @@
-# Joy Autopwn Framework v6.0
+# Autopwn Framework v6.0
 
 A fully automated, modular web pentesting framework designed to quickly scan, detect, and exploit common web vulnerabilities. Built specifically for educational environments and lab use (such as DVWA).
 
@@ -41,4 +41,4 @@ python autopwn.py
 ## Disclaimer
 
 **For Educational / Lab Use Only.** 
-This tool was created by Joy Mahuvagara for use in authorized, controlled environments (like DVWA). Do not use this framework against targets you do not have explicit permission to test.
+This tool was created for use in authorized, controlled environments (like DVWA). Do not use this framework against targets you do not have explicit permission to test.
